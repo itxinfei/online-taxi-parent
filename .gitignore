@@ -42,3 +42,6 @@ service-jms-consumer/service-jms-consumer.iml
 service-jms-consumer/target/
 service-jms-produce/service-jms-produce.iml
 service-jms-produce/target/
+
+# 大文件仅保留本地，不纳入版本控制
+/online-taxi-demo-app.zip
